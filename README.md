@@ -104,6 +104,10 @@ TIMEDOG_DATA_DIR=/tmp/timedog build/TimeDog.app/Contents/MacOS/TimeDog
 
 TimeDog has no third-party dependencies.
 
+## History
+
+TimeDog has been in development since September 2026. The public repository starts from a clean copy made in December 2026, so earlier commits are not here.
+
 ## License
 
 [MIT](LICENSE)
