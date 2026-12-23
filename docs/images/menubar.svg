@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 50 412 412" width="18" height="18">
+  <!-- The hourglass from logo.svg in one color. The sand is cut out. -->
+  <g transform="rotate(14 256 256)">
+    <path fill-rule="evenodd" d="M150 116H362C366 200 300 216 284 256C300 296 366 312 362 396H150C146 312 212 296 228 256C212 216 146 200 150 116ZM184 372C196 336 238 334 256 304C274 334 316 336 328 372Z"/>
+    <rect x="114" y="78" width="284" height="54" rx="27"/>
+    <rect x="114" y="380" width="284" height="54" rx="27"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test
+        run: scripts/test.sh
+      - name: Build the app
+        run: UNIVERSAL=1 scripts/build-app.sh
+      - name: Check the signature
+        run: codesign --verify --strict build/TimeDog.app
